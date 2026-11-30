@@ -139,6 +139,7 @@ modules=(
 "javascript/new_frameworks/docusaurus|https://github.com/aqwertyuiop48/docusaurus.git|main"
 "kotlin/algorithms/Kotlin|https://github.com/aqwertyuiop48/Kotlin.git|master"
 "Python/algorithms/Python|https://github.com/aqwertyuiop48/Python.git|master"
+"Python/algorithms/sub/Python|https://github.com/aqwertyuiop48/Python.git|sub"
 "java/algorithms/Java|https://github.com/aqwertyuiop48/Java.git|master"
 "algorithms/CLRS|https://github.com/aqwertyuiop48/CLRS.git|main"
 "javascript/saas-microservices|https://github.com/aqwertyuiop48/saas-microservices.git|main"

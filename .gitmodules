@@ -718,6 +718,11 @@
 	url = https://github.com/aqwertyuiop48/Python.git
 	branch = master
 
+[submodule "Python/algorithms/sub/Python"]
+	path = Python/algorithms/sub/Python
+	url = https://github.com/aqwertyuiop48/Python.git
+	branch = sub
+
 [submodule "java/algorithms/Java"]
 	path = java/algorithms/Java
 	url = https://github.com/aqwertyuiop48/Java.git
